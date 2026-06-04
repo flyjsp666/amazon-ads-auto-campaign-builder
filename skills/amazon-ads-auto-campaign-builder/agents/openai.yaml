@@ -1,0 +1,3 @@
+display_name: Amazon Ads Auto Campaign Builder
+short_description: Batch create Amazon Ads Sponsored Products automatic campaign bulk upload files.
+default_prompt: Build upload-ready Amazon Sponsored Products automatic campaign bulk upload workbooks from one or more SKUs, using fixed bids and close-match targeting only.
